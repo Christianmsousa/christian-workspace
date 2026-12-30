@@ -1,0 +1,6 @@
+---
+description: AGENTS.md leads to .ia/.
+alwaysApply: true
+globs: []
+---
+@AGENTS.md

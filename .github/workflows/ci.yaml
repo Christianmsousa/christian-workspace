@@ -1,0 +1,18 @@
+# Template: build and tests only, no deploy.
+# Fill in the steps, then replace `workflow_dispatch` with `pull_request`.
+name: ci
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # - add the language setup action here
+      - name: Build and test
+        run: echo "Replace with the project's build and test commands"
