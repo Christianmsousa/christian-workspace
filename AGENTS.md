@@ -59,7 +59,7 @@ Modules: `<list>`. Who owns what: <file>. Service = one domain; use case = sever
 | Backward compatibility | <required \| not required> |
 | API casing and pagination | <e.g. snake_case, cursor> |
 | Package manager | <npm \| yarn \| pnpm> |
-| Commit format | <e.g. Conventional Commits, language, scope> |
+| Commit format | `[TASK-123] type(scope): description`, Conventional Commits; branch `type/KEY-NUMBER-what_it_does`: skill [`commit`](.ia/skills/shared/commit/SKILL.md) |
 
 ## Rules that break the build
 

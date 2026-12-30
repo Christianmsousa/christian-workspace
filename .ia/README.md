@@ -36,7 +36,7 @@ Add an agent only for a recurring responsibility with its own way of thinking an
 
 | Side | Files |
 |------|-------|
-| shared | [`discover-project`](skills/shared/discover-project/SKILL.md), [`pr-description`](skills/shared/pr-description/SKILL.md), [`write-doc`](skills/shared/write-doc/SKILL.md), [`write-spec`](skills/shared/write-spec/SKILL.md) |
+| shared | [`commit`](skills/shared/commit/SKILL.md), [`discover-project`](skills/shared/discover-project/SKILL.md), [`release`](skills/shared/release/SKILL.md), [`pr-description`](skills/shared/pr-description/SKILL.md), [`write-doc`](skills/shared/write-doc/SKILL.md), [`write-spec`](skills/shared/write-spec/SKILL.md) |
 | back | [`database-review`](skills/back/database-review/SKILL.md), [`new-endpoint`](skills/back/new-endpoint/SKILL.md), [`new-feign-integration`](skills/back/new-feign-integration/SKILL.md), [`new-migration`](skills/back/new-migration/SKILL.md), [`review-architecture`](skills/back/review-architecture/SKILL.md), [`sync-api-collection`](skills/back/sync-api-collection/SKILL.md) |
 | front | [`break-ui`](skills/front/break-ui/SKILL.md), [`new-api-integration`](skills/front/new-api-integration/SKILL.md), [`debug-ui`](skills/front/debug-ui/SKILL.md), [`design-plan`](skills/front/design-plan/SKILL.md), [`design-review`](skills/front/design-review/SKILL.md), [`fix-errors`](skills/front/fix-errors/SKILL.md), [`new-feature`](skills/front/new-feature/SKILL.md), [`write-tests`](skills/front/write-tests/SKILL.md) |
 
